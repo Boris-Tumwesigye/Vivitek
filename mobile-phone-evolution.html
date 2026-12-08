@@ -254,6 +254,81 @@
         font-size: 22px;
       }
     }
+
+    /* MOBILE PHONE EVOLUTION TIMELINE */
+    .phone-timeline {
+      margin: 35px 0;
+      padding: 22px;
+      background: #f2f7fb;
+      border-left: 5px solid #123b65;
+      border-radius: 12px;
+    }
+
+    .phone-timeline > h2 {
+      color: #123b65;
+      margin-top: 0;
+    }
+
+    .timeline-item {
+      background: #ffffff;
+      margin: 22px 0;
+      padding: 18px;
+      border-radius: 10px;
+      border: 1px solid #dce5ed;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+    }
+
+    .timeline-item h3 {
+      color: #123b65;
+      margin-top: 0;
+    }
+
+    .timeline-item img {
+      display: block;
+      width: 100%;
+      max-width: 430px;
+      max-height: 300px;
+      object-fit: contain;
+      margin: 15px auto;
+      border-radius: 8px;
+      background: #e9eef3;
+    }
+
+    .timeline-item small {
+      color: #555;
+      font-size: 12px;
+    }
+
+    body.dark-mode .phone-timeline {
+      background: #182b3d;
+      border-left-color: #78b7ed;
+    }
+
+    body.dark-mode .phone-timeline > h2,
+    body.dark-mode .timeline-item h3 {
+      color: #a9d5ff;
+    }
+
+    body.dark-mode .timeline-item {
+      background: #24394d;
+      border-color: #40566b;
+      color: #f1f5f9;
+    }
+
+    body.dark-mode .timeline-item small {
+      color: #cbd5e1;
+    }
+
+    @media (max-width: 600px) {
+      .phone-timeline {
+        padding: 14px;
+      }
+
+      .timeline-item {
+        padding: 14px;
+      }
+    }
+
   </style>
 </head>
 
